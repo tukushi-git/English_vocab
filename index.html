@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English_vocab</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap');
+    body { font-family: 'M PLUS Rounded 1c', sans-serif; }
+    .font-info { font-family: 'Noto Sans JP', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-100 min-h-screen flex items-center justify-center p-4 text-slate-800">
+
+  <div class="w-full max-w-md bg-white rounded-3xl shadow-xl p-6 md:p-8">
+    <div class="text-center mb-6">
+      <span class="inline-block bg-indigo-100 text-indigo-700 font-bold px-3 py-1 rounded-full text-xs tracking-wider uppercase mb-2">英単語の意味クイズ</span>
+      <h1 class="text-2xl font-extrabold text-slate-800">挑戦するジャンルを選んでね
+      </h1>
+    </div>
+
+    <!-- 4つのボタンの上に小さく「test1」を表示 -->
+    <div class="text-xs font-bold text-slate-400 mb-2">単語を知らないと始まらない・単語は英語の命（by英語教員）</div>
+
+    <div class="grid grid-cols-1 gap-4">
+      <a href="quiz.html?mode=questions_english_vocab_20261130_3choices" class="group flex items-center justify-between p-4 bg-gradient-to-r from-red-500 to-rose-500 text-white rounded-2xl shadow-md hover:shadow-lg transform hover:-translate-y-0.5 transition-all">
+        <div class="text-left">
+          <div class="font-extrabold text-lg">英単語(115問)</div>
+          <div class="text-xs text-white/80">3択</div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-white/60 group-hover:text-white group-hover:translate-x-1 transition-all"></i>
+      </a>
+
+      <a href="quiz.html?mode=questions_english_vocab_20261130_5choices" class="group flex items-center justify-between p-4 bg-gradient-to-r from-blue-500 to-indigo-500 text-white rounded-2xl shadow-md hover:shadow-lg transform hover:-translate-y-0.5 transition-all">
+        <div class="text-left">
+          <div class="font-extrabold text-lg">英単語(115問)</div>
+          <div class="text-xs text-white/80">5択</div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-white/60 group-hover:text-white group-hover:translate-x-1 transition-all"></i>
+      </a>
+
+    </div>
+    <div class="text-xs font-bold text-slate-800 text-right my-2">出典：「さくノート」</div>
+
+
+  </div>
+
+</body>
+</html>
