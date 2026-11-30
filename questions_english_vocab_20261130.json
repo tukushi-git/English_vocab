@@ -1,0 +1,1152 @@
+[
+  {
+    "question": "meter",
+    "options": [
+      "キログラム",
+      "リットル",
+      "メートル"
+    ],
+    "answer": "メートル",
+    "explanation": "「meter」は長さの単位「メートル」、または「計器、メーター」という意味です。例: The pool is 25 meters long.（そのプールは長さ25メートルです。）"
+  },
+  {
+    "question": "become",
+    "options": [
+      "〜になる",
+      "〜を選ぶ",
+      "〜を始める"
+    ],
+    "answer": "〜になる",
+    "explanation": "「become」は動詞で「〜になる」という意味です。例: She wants to become a doctor.（彼女は医者になりたがっています。）"
+  },
+  {
+    "question": "happen",
+    "options": [
+      "到着する",
+      "起こる、生じる",
+      "準備する"
+    ],
+    "answer": "起こる、生じる",
+    "explanation": "「happen」は自動詞で「（出来事などが）起こる、生じる」という意味です。例: What happened to you?（あなたに何が起こったのですか？）"
+  },
+  {
+    "question": "lend",
+    "options": [
+      "借りる",
+      "返す",
+      "貸す"
+    ],
+    "answer": "貸す",
+    "explanation": "「lend」は「（人に物を）貸す」という意味です。反対に「借りる」は borrow です。例: Can you lend me your pen?（あなたのペンを貸してくれますか？）"
+  },
+  {
+    "question": "treat",
+    "options": [
+      "扱う、もてなす",
+      "避ける、逃げる",
+      "壊す、破る"
+    ],
+    "answer": "扱う、もてなす",
+    "explanation": "「treat」は動詞で「扱う、治療する、もてなす」という意味です。例: Please treat animals kindly.（動物を優しく扱ってください。）"
+  },
+  {
+    "question": "kindly",
+    "options": [
+      "親切に、優しく",
+      "厳しく、冷たく",
+      "急いで、慌てて"
+    ],
+    "answer": "親切に、優しく",
+    "explanation": "「kindly」は副詞で「親切に、優しく、思いやりをもって」という意味です。例: He smiled kindly at me.（彼は私に優しく微笑みました。）"
+  },
+  {
+    "question": "goods",
+    "options": [
+      "規則、ルール",
+      "商品、品物",
+      "景色、風景"
+    ],
+    "answer": "商品、品物",
+    "explanation": "「goods」は複数形で「商品、品物、貨物」という意味です。例: This shop sells sporting goods.（この店はスポーツ用品を売っています。）"
+  },
+  {
+    "question": "shelves",
+    "options": [
+      "階段（stairの複数形）",
+      "引き出し（drawerの複数形）",
+      "棚（shelfの複数形）"
+    ],
+    "answer": "棚（shelfの複数形）",
+    "explanation": "「shelves」は名詞「shelf（棚）」の複数形です。例: There are many books on the shelves.（棚にはたくさんの本があります。）"
+  },
+  {
+    "question": "shelf",
+    "options": [
+      "棚",
+      "窓",
+      "机"
+    ],
+    "answer": "棚",
+    "explanation": "「shelf」は名詞で「棚（本棚や商品棚など）」という意味です。複数形は shelves です。例: Put the cup back on the shelf.（コップを棚に戻しなさい。）"
+  },
+  {
+    "question": "drop",
+    "options": [
+      "投げる、蹴る",
+      "持ち上げる、拾う",
+      "落とす、落ちる"
+    ],
+    "answer": "落とす、落ちる",
+    "explanation": "「drop」は動詞で「（うっかり）落とす、落ちる」という意味です。例: Be careful not to drop the glass.（グラスを落とさないように気をつけて。）"
+  },
+  {
+    "question": "blame",
+    "options": [
+      "褒める、称賛する",
+      "責める、〜のせいにする",
+      "許す、認める"
+    ],
+    "answer": "責める、〜のせいにする",
+    "explanation": "「blame」は動詞で「責める、非難する、〜のせいにする」という意味です。例: Don't blame yourself.（自分を責めないで。）"
+  },
+  {
+    "question": "Good for you",
+    "options": [
+      "よかったね、えらいね",
+      "お大事に",
+      "気をつけて"
+    ],
+    "answer": "よかったね、えらいね",
+    "explanation": "「Good for you.」は相手の成功や良い出来事を聞いて「よかったね！」「すごいね！」と喜ぶ表現です。例: You passed the exam? Good for you!（試験に合格したの？よかったね！）"
+  },
+  {
+    "question": "by mistake",
+    "options": [
+      "わざと、故意に",
+      "時間通りに",
+      "間違えて、うっかり"
+    ],
+    "answer": "間違えて、うっかり",
+    "explanation": "「by mistake」は「間違えて、誤って」という意味の熟語です。例: I took your umbrella by mistake.（間違えてあなたの傘を持って行ってしまいました。）"
+  },
+  {
+    "question": "everything",
+    "options": [
+      "すべてのもの、こと",
+      "何か特別なもの",
+      "何もないこと"
+    ],
+    "answer": "すべてのもの、こと",
+    "explanation": "「everything」は代名詞で「すべてのもの、すべてのこと」という意味です。例: Everything is ready for the trip.（旅行の準備はすべて整っています。）"
+  },
+  {
+    "question": "decide",
+    "options": [
+      "忘れる、思い出す",
+      "決める、決心する",
+      "迷う、ためらう"
+    ],
+    "answer": "決める、決心する",
+    "explanation": "「decide」は動詞で「〜を決める、決心する」という意味です。例: I decided to study abroad.（私は留学することを決めました。）"
+  },
+  {
+    "question": "particular",
+    "options": [
+      "一般的な、普通の",
+      "簡単な、単純な",
+      "特定の、特別な"
+    ],
+    "answer": "特定の、特別な",
+    "explanation": "「particular」は形容詞で「特定の、特別の、特有の」という意味です。例: Is there any particular reason?（何か特別な理由はありますか？）"
+  },
+  {
+    "question": "waiting room",
+    "options": [
+      "更衣室",
+      "待合室",
+      "会議室"
+    ],
+    "answer": "待合室",
+    "explanation": "「waiting room」は病院や駅などの「待合室」という意味です。例: Please wait in the waiting room.（待合室でお待ちください。）"
+  },
+  {
+    "question": "lonely",
+    "options": [
+      "退屈な、つまらない",
+      "寂しい、孤独な",
+      "賑やかな、楽しい"
+    ],
+    "answer": "寂しい、孤独な",
+    "explanation": "「lonely」は形容詞で「寂しい、孤独な」という意味です。例: He felt lonely in the new city.（彼はその新しい街で寂しく感じました。）"
+  },
+  {
+    "question": "spoke",
+    "options": [
+      "話した（speakの過去形）",
+      "書いた（writeの過去形）",
+      "聞いた（hearの過去形）"
+    ],
+    "answer": "話した（speakの過去形）",
+    "explanation": "「spoke」は動詞「speak（話す）」の過去形です。例: She spoke English very well.（彼女はとても上手に英語を話しました。）"
+  },
+  {
+    "question": "listener",
+    "options": [
+      "筆者、作家",
+      "聞き手、聴衆",
+      "話し手、講演者"
+    ],
+    "answer": "聞き手、聴衆",
+    "explanation": "「listener」は名詞で「聞き手、聴取者、リスナー」という意味です。例: She is a very good listener.（彼女はとても聞き上手です。）"
+  },
+  {
+    "question": "action",
+    "options": [
+      "行動、動き",
+      "考え、意見",
+      "休息、睡眠"
+    ],
+    "answer": "行動、動き",
+    "explanation": "「action」は名詞で「行動、行為、動き」という意味です。例: Actions speak louder than words.（行動は言葉よりも雄弁である。）"
+  },
+  {
+    "question": "in particular",
+    "options": [
+      "特に、とりわけ",
+      "突然、急に",
+      "一般に、普通に"
+    ],
+    "answer": "特に、とりわけ",
+    "explanation": "「in particular」は「特に、とりわけ」という意味の熟語（＝especially）です。例: I like fruit, apples in particular.（私は果物が好きで、特にリンゴが好きです。）"
+  },
+  {
+    "question": "take action",
+    "options": [
+      "休憩をとる",
+      "メモをとる",
+      "行動を起こす"
+    ],
+    "answer": "行動を起こす",
+    "explanation": "「take action」は「行動を起こす、対策を講じる」という意味の表現です。例: We must take action now.（私たちは今すぐ行動を起こさなければなりません。）"
+  },
+  {
+    "question": "gave",
+    "options": [
+      "与えた（giveの過去形）",
+      "送った（sendの過去形）",
+      "受け取った（getの過去形）"
+    ],
+    "answer": "与えた（giveの過去形）",
+    "explanation": "「gave」は動詞「give（与える、あげる）」の過去形です。例: My father gave me a watch.（父は私に腕時計をくれました。）"
+  },
+  {
+    "question": "taught",
+    "options": [
+      "学んだ（learnの過去形）",
+      "教えた（teachの過去形）",
+      "考えた（thinkの過去形）"
+    ],
+    "answer": "教えた（teachの過去形）",
+    "explanation": "「taught」は動詞「teach（教える）」の過去形・過去分詞形です。例: Mr. Brown taught us math.（ブラウン先生は私たちに数学を教えました。）"
+  },
+  {
+    "question": "future",
+    "options": [
+      "現在、今",
+      "過去、昔",
+      "未来、将来"
+    ],
+    "answer": "未来、将来",
+    "explanation": "「future」は名詞で「未来、将来」という意味です。例: What do you want to be in the future?（将来何になりたいですか？）"
+  },
+  {
+    "question": "nursery school",
+    "options": [
+      "小学校",
+      "図書館",
+      "保育園、託児所"
+    ],
+    "answer": "保育園、託児所",
+    "explanation": "「nursery school」は「保育園、幼稚園（託児所）」という意味です。例: My little sister goes to a nursery school.（私の妹は保育園に通っています。）"
+  },
+  {
+    "question": "nap",
+    "options": [
+      "昼寝、うたた寝",
+      "朝食、軽食",
+      "散歩、運動"
+    ],
+    "answer": "昼寝、うたた寝",
+    "explanation": "「nap」は名詞で「昼寝、うたた寝」、動詞で「うたた寝する」という意味です。例: I usually take a nap after lunch.（私は普段昼食後に昼寝をします。）"
+  },
+  {
+    "question": "beside",
+    "options": [
+      "〜の後ろに",
+      "〜の上に",
+      "〜のそばに、〜の横に"
+    ],
+    "answer": "〜のそばに、〜の横に",
+    "explanation": "「beside」は前置詞で「〜のそばに、〜の隣に（＝next to）」という意味です。例: Come and sit beside me.（来て私の隣に座りなさい。）"
+  },
+  {
+    "question": "fell",
+    "options": [
+      "感じた（feelの過去形）",
+      "見つけた（findの過去形）",
+      "落ちた、倒れた（fallの過去形）"
+    ],
+    "answer": "落ちた、倒れた（fallの過去形）",
+    "explanation": "「fell」は動詞「fall（落ちる、倒れる、〜の状態になる）」の過去形です。例: The leaves fell from the trees.（葉が木から落ちました。）"
+  },
+  {
+    "question": "asleep",
+    "options": [
+      "疲れて",
+      "目を覚まして",
+      "眠って"
+    ],
+    "answer": "眠って",
+    "explanation": "「asleep」は形容詞で「眠っている（状態で）」という意味です。例: The baby is fast asleep.（赤ちゃんはぐっすり眠っています。）"
+  },
+  {
+    "question": "thank you",
+    "options": [
+      "ごめんなさい",
+      "どういたしまして",
+      "ありがとう"
+    ],
+    "answer": "ありがとう",
+    "explanation": "「thank you」は感謝を表す「ありがとう」という表現です。例: Thank you for your help.（手伝ってくれてありがとう。）"
+  },
+  {
+    "question": "importance",
+    "options": [
+      "危険性、難しさ",
+      "重要性、大切さ",
+      "楽しさ、面白さ"
+    ],
+    "answer": "重要性、大切さ",
+    "explanation": "「importance」は名詞で「重要性、大切さ」という意味です（形容詞は important）。例: We know the importance of water.（私たちは水の重要性を知っています。）"
+  },
+  {
+    "question": "take 〜 for a walk",
+    "options": [
+      "〜を病院に連れて行く",
+      "〜を買い物に誘う",
+      "〜を散歩に連れて行く"
+    ],
+    "answer": "〜を散歩に連れて行く",
+    "explanation": "「take 〜 for a walk」は「（犬や人など）〜を散歩に連れて行く」という熟語です。例: I take my dog for a walk every morning.（私は毎朝犬を散歩に連れて行きます。）"
+  },
+  {
+    "question": "after a while",
+    "options": [
+      "しばらくして",
+      "すぐに、直ちに",
+      "同時に"
+    ],
+    "answer": "しばらくして",
+    "explanation": "「after a while」は「しばらくして、やがて」という意味の表現です。例: After a while, it began to rain.（しばらくして、雨が降り始めました。）"
+  },
+  {
+    "question": "fall asleep",
+    "options": [
+      "眠りにつく、寝入る",
+      "横になる、休む",
+      "目を覚ます、起きる"
+    ],
+    "answer": "眠りにつく、寝入る",
+    "explanation": "「fall asleep」は「眠りにつく、寝入る」という意味の熟語です。例: I fell asleep while reading a book.（本を読んでいる間に眠ってしまいました。）"
+  },
+  {
+    "question": "make use of 〜",
+    "options": [
+      "〜を利用する、活用する",
+      "〜を修理する、直す",
+      "〜を片付ける、捨てる"
+    ],
+    "answer": "〜を利用する、活用する",
+    "explanation": "「make use of 〜」は「〜を利用する、有効に使う（＝use）」という意味の熟語です。例: You should make use of the library.（あなたは図書館を活用すべきです。）"
+  },
+  {
+    "question": "piece",
+    "options": [
+      "一片、1個、作品",
+      "全体、すべて",
+      "種類、グループ"
+    ],
+    "answer": "一片、1個、作品",
+    "explanation": "「piece」は名詞で「（切り分けた）一片、1個、断片、作品」という意味です。例: Would you like a piece of cake?（ケーキを一切れいかがですか？）"
+  },
+  {
+    "question": "camera",
+    "options": [
+      "カメラ、写真機",
+      "鏡",
+      "時計"
+    ],
+    "answer": "カメラ、写真機",
+    "explanation": "「camera」は名詞で「カメラ、写真機」という意味です。例: He took a picture with his camera.（彼はカメラで写真を撮りました。）"
+  },
+  {
+    "question": "honey",
+    "options": [
+      "ハチミツ",
+      "バター",
+      "砂糖"
+    ],
+    "answer": "ハチミツ",
+    "explanation": "「honey」は名詞で「ハチミツ」という意味です。例: I put some honey in my tea.（私は紅茶にハチミツを少し入れます。）"
+  },
+  {
+    "question": "heat",
+    "options": [
+      "熱、暑さ",
+      "冷たさ、寒さ",
+      "光、明るさ"
+    ],
+    "answer": "熱、暑さ",
+    "explanation": "「heat」は名詞で「熱、暑さ」、動詞で「熱する、温める」という意味です。例: Plants need light and heat to grow.（植物が育つには光と熱が必要です。）"
+  },
+  {
+    "question": "balance",
+    "options": [
+      "スピード、速度",
+      "バランス、均衡",
+      "サイズ、大きさ"
+    ],
+    "answer": "バランス、均衡",
+    "explanation": "「balance」は名詞で「バランス、均衡、釣り合い」という意味です。例: It is hard to keep balance on ice.（氷の上でバランスを保つのは難しいです。）"
+  },
+  {
+    "question": "flash",
+    "options": [
+      "音、響き",
+      "閃光、フラッシュ",
+      "影、暗闇"
+    ],
+    "answer": "閃光、フラッシュ",
+    "explanation": "「flash」は名詞で「閃光、ひらめき、フラッシュ」、動詞で「きらめく」という意味です。例: Do not use a flash in the museum.（美術館ではフラッシュを使わないでください。）"
+  },
+  {
+    "question": "fashionable",
+    "options": [
+      "地味な、質素な",
+      "流行の、おしゃれな",
+      "時代遅れの、古い"
+    ],
+    "answer": "流行の、おしゃれな",
+    "explanation": "「fashionable」は形容詞で「流行の、おしゃれな」という意味です。例: She always wears fashionable clothes.（彼女はいつもおしゃれな服を着ています。）"
+  },
+  {
+    "question": "tidy",
+    "options": [
+      "散らかった、汚い",
+      "きちんとした、片付いた",
+      "壊れた、古い"
+    ],
+    "answer": "きちんとした、片付いた",
+    "explanation": "「tidy」は形容詞で「きちんとした、整頓された」、動詞で「片付ける」という意味です。例: Keep your room clean and tidy.（部屋を清潔にきちんと片付けておきなさい。）"
+  },
+  {
+    "question": "slowly",
+    "options": [
+      "速く、急いで",
+      "ゆっくりと",
+      "静かに、こっそり"
+    ],
+    "answer": "ゆっくりと",
+    "explanation": "「slowly」は副詞で「ゆっくりと、遅く」という意味です。例: Please speak more slowly.（もっとゆっくり話してください。）"
+  },
+  {
+    "question": "Give it a try.",
+    "options": [
+      "やってみて、試してみて",
+      "落ち着いて",
+      "あきらめないで"
+    ],
+    "answer": "やってみて、試してみて",
+    "explanation": "「Give it a try.」は「一度やってみて」「試してみて」と相手を後押しする表現です。例: It looks fun. Give it a try!（楽しそうだね。やってみなよ！）"
+  },
+  {
+    "question": "became",
+    "options": [
+      "〜を始めた（beginの過去形）",
+      "〜に来た（comeの過去形）",
+      "〜になった（becomeの過去形）"
+    ],
+    "answer": "〜になった（becomeの過去形）",
+    "explanation": "「became」は動詞「become（〜になる）」の過去形です。例: It became dark outside.（外が暗くなりました。）"
+  },
+  {
+    "question": "send",
+    "options": [
+      "受け取る",
+      "届ける",
+      "送る"
+    ],
+    "answer": "送る",
+    "explanation": "「send」は動詞で「（手紙や荷物などを）送る」という意味です。例: I will send you an email tomorrow.（明日あなたにメールを送ります。）"
+  },
+  {
+    "question": "postcard",
+    "options": [
+      "絵はがき、郵便はがき",
+      "封筒",
+      "切手"
+    ],
+    "answer": "絵はがき、郵便はがき",
+    "explanation": "「postcard」は名詞で「絵はがき、郵便はがき」という意味です。例: She sent me a postcard from Paris.（彼女はパリから私に絵はがきを送ってくれました。）"
+  },
+  {
+    "question": "than",
+    "options": [
+      "〜と同じくらい",
+      "〜よりも",
+      "〜のように"
+    ],
+    "answer": "〜よりも",
+    "explanation": "「than」は比較級と一緒に使って「〜よりも」という意味を表します。例: Ken is taller than Tom.（ケンはトムよりも背が高いです。）"
+  },
+  {
+    "question": "more",
+    "options": [
+      "より少ない、ほとんど〜ない",
+      "より多くの、もっと",
+      "最も多い、一番"
+    ],
+    "answer": "より多くの、もっと",
+    "explanation": "「more」は many / much の比較級で「より多くの、もっと」という意味です。例: I need more time to finish it.（それを終えるにはもっと時間が必要です。）"
+  },
+  {
+    "question": "high-tech",
+    "options": [
+      "伝統的な、昔ながらの",
+      "手作りの、素朴な",
+      "ハイテクの、高度技術の"
+    ],
+    "answer": "ハイテクの、高度技術の",
+    "explanation": "「high-tech」は形容詞で「ハイテクの、先端技術の」という意味です。例: Japan is famous for its high-tech products.（日本はハイテク製品で有名です。）"
+  },
+  {
+    "question": "cafe",
+    "options": [
+      "カフェ、喫茶店",
+      "図書館",
+      "郵便局"
+    ],
+    "answer": "カフェ、喫茶店",
+    "explanation": "「cafe」は名詞で「カフェ、喫茶店」という意味です。例: Let's meet at the cafe near the station.（駅の近くのカフェで会いましょう。）"
+  },
+  {
+    "question": "Mt.",
+    "options": [
+      "〜湖（Lakeの略）",
+      "〜川（Riverの略）",
+      "〜山（Mountの略）"
+    ],
+    "answer": "〜山（Mountの略）",
+    "explanation": "「Mt.」は「Mount（〜山）」の略で、Mt. Fuji（富士山）のように使います。例: Mt. Fuji is the highest mountain in Japan.（富士山は日本で一番高い山です。）"
+  },
+  {
+    "question": "most",
+    "options": [
+      "より〜な",
+      "少しの、わずかな",
+      "最も〜、ほとんどの"
+    ],
+    "answer": "最も〜、ほとんどの",
+    "explanation": "「most」は最上級を作る「最も〜」や、代名詞・形容詞の「ほとんどの」という意味です。例: Most students like summer vacation.（ほとんどの生徒は夏休みが好きです。）"
+  },
+  {
+    "question": "London",
+    "options": [
+      "ニューヨーク（アメリカの都市）",
+      "ロンドン（イギリスの首都）",
+      "パリ（フランスの首都）"
+    ],
+    "answer": "ロンドン（イギリスの首都）",
+    "explanation": "「London」はイギリスの首都「ロンドン」のことです。例: Have you ever been to London?（ロンドンに行ったことがありますか？）"
+  },
+  {
+    "question": "useful",
+    "options": [
+      "危険な、有害な",
+      "役に立つ、便利な",
+      "役に立たない、不便な"
+    ],
+    "answer": "役に立つ、便利な",
+    "explanation": "「useful」は形容詞で「役に立つ、有用な、便利な」という意味です。例: This dictionary is very useful.（この辞書はとても役に立ちます。）"
+  },
+  {
+    "question": "parfait",
+    "options": [
+      "パフェ",
+      "クッキー",
+      "パンケーキ"
+    ],
+    "answer": "パフェ",
+    "explanation": "「parfait」はデザートの「パフェ」という意味です。例: I ordered a chocolate parfait.（私はチョコレートパフェを注文しました。）"
+  },
+  {
+    "question": "stylish",
+    "options": [
+      "古臭い、野暮ったい",
+      "スタイリッシュな、洗練された",
+      "重苦しい、暗い"
+    ],
+    "answer": "スタイリッシュな、洗練された",
+    "explanation": "「stylish」は形容詞で「スタイリッシュな、洗練された、おしゃれな」という意味です。例: He bought a stylish jacket.（彼は洗練されたジャケットを買いました。）"
+  },
+  {
+    "question": "centimeter",
+    "options": [
+      "キロメートル",
+      "センチメートル",
+      "ミリリットル"
+    ],
+    "answer": "センチメートル",
+    "explanation": "「centimeter」は長さの単位「センチメートル（cm）」という意味です。例: This pencil is 15 centimeters long.（この鉛筆は長さ15センチです。）"
+  },
+  {
+    "question": "another",
+    "options": [
+      "もう一つの、別の",
+      "最後の、終わりの",
+      "同じ、同一の"
+    ],
+    "answer": "もう一つの、別の",
+    "explanation": "「another」は「（不特定の）もう一つの、別の」という意味です。例: Would you like another cup of coffee?（コーヒーをもう一杯いかがですか？）"
+  },
+  {
+    "question": "lotus",
+    "options": [
+      "ハス（蓮）",
+      "バラ（薔薇）",
+      "ヒマワリ（向日葵）"
+    ],
+    "answer": "ハス（蓮）",
+    "explanation": "「lotus」は植物の「ハス（蓮）」という意味です。例: Lotus flowers bloom in summer.（ハスの花は夏に咲きます。）"
+  },
+  {
+    "question": "leaves",
+    "options": [
+      "葉（leafの複数形）",
+      "根（rootの複数形）",
+      "枝（branchの複数形）"
+    ],
+    "answer": "葉（leafの複数形）",
+    "explanation": "「leaves」は名詞「leaf（葉）」の複数形です。例: The leaves turn red in autumn.（秋になると葉が赤くなります。）"
+  },
+  {
+    "question": "leaf",
+    "options": [
+      "種",
+      "葉",
+      "花びら"
+    ],
+    "answer": "葉",
+    "explanation": "「leaf」は名詞で「（植物の）葉」という意味です。複数形は leaves です。例: A green leaf fell on the ground.（緑の葉が地面に落ちました。）"
+  },
+  {
+    "question": "wet",
+    "options": [
+      "濡れた、湿った",
+      "乾いた、乾燥した",
+      "凍った、冷たい"
+    ],
+    "answer": "濡れた、湿った",
+    "explanation": "「wet」は形容詞で「濡れた、湿った」という意味です（反対語は dry）。例: My clothes got wet in the rain.（雨で服が濡れました。）"
+  },
+  {
+    "question": "raindrop",
+    "options": [
+      "雨粒、雨だれ",
+      "雪の結晶",
+      "雷、稲妻"
+    ],
+    "answer": "雨粒、雨だれ",
+    "explanation": "「raindrop」は名詞で「雨粒、雨しずく」という意味です。例: Raindrops rolled off the lotus leaf.（雨粒がハスの葉から転がり落ちました。）"
+  },
+  {
+    "question": "lid",
+    "options": [
+      "ふた（蓋）",
+      "取っ手（とって）",
+      "底（そこ）"
+    ],
+    "answer": "ふた（蓋）",
+    "explanation": "「lid」は容器や鍋などの「ふた（蓋）」という意味です。例: Put the lid on the pot.（鍋にふたをしなさい。）"
+  },
+  {
+    "question": "stick",
+    "options": [
+      "溶ける、消える／石",
+      "くっつく、貼り付く／棒",
+      "離れる、落ちる／紐"
+    ],
+    "answer": "くっつく、貼り付く／棒",
+    "explanation": "「stick」は動詞で「くっつく、突き刺す」、名詞で「棒、杖」という意味です。例: Yogurt doesn't stick to this lid.（このふたにはヨーグルトがくっつきません。）"
+  },
+  {
+    "question": "stick to 〜",
+    "options": [
+      "〜にくっつく、〜をやり通す",
+      "〜を諦める、やめる",
+      "〜から離れる、逃げる"
+    ],
+    "answer": "〜にくっつく、〜をやり通す",
+    "explanation": "「stick to 〜」は「〜にくっつく、付着する」「（計画や信念などを）守り通す」という意味の熟語です。例: Wet paper sticks to glass.（濡れた紙はガラスにくっつきます。）"
+  },
+  {
+    "question": "without",
+    "options": [
+      "〜の代わりに",
+      "〜と一緒に、〜を持って",
+      "〜なしで、〜せずに"
+    ],
+    "answer": "〜なしで、〜せずに",
+    "explanation": "「without」は前置詞で「〜なしで、〜を持たずに、〜せずに」という意味です。例: I cannot live without water.（私は水なしでは生きられません。）"
+  },
+  {
+    "question": "pet",
+    "options": [
+      "昆虫",
+      "ペット、飼い動物",
+      "野生動物"
+    ],
+    "answer": "ペット、飼い動物",
+    "explanation": "「pet」は名詞で「ペット、愛玩動物」、動詞で「なでる」という意味です。例: Do you have any pets?（何かペットを飼っていますか？）"
+  },
+  {
+    "question": "icy",
+    "options": [
+      "乾いた、砂っぽい",
+      "氷の張った、とても冷たい",
+      "蒸し暑い、熱い"
+    ],
+    "answer": "氷の張った、とても冷たい",
+    "explanation": "「icy」は形容詞で「氷の、氷が張って滑りやすい、非常に冷たい」という意味です。例: Be careful on the icy road.（凍った道では気をつけてください。）"
+  },
+  {
+    "question": "slip",
+    "options": [
+      "滑る、足を滑らせる",
+      "転がる、回る",
+      "跳ぶ、飛び越える"
+    ],
+    "answer": "滑る、足を滑らせる",
+    "explanation": "「slip」は動詞で「（氷や濡れた床などで）滑る、足を滑らせる」という意味です。例: He slipped on the wet floor.（彼は濡れた床で滑りました。）"
+  },
+  {
+    "question": "paw",
+    "options": [
+      "（動物の爪のある）足、前足",
+      "翼、羽",
+      "しっぽ、尾"
+    ],
+    "answer": "（動物の爪のある）足、前足",
+    "explanation": "「paw」は犬や猫などの「（爪や肉球のある）足、前足」という意味です。例: The cat licked its paw.（その猫は自分の前足をなめました。）"
+  },
+  {
+    "question": "groove",
+    "options": [
+      "穴、隙間",
+      "山、突起",
+      "溝（みぞ）"
+    ],
+    "answer": "溝（みぞ）",
+    "explanation": "「groove」は名詞で「（細長い）溝（みぞ）」という意味です。例: These shoes have deep grooves on the soles.（これらの靴は靴底に深い溝があります。）"
+  },
+  {
+    "question": "invention",
+    "options": [
+      "発見、発掘",
+      "発明、発明品",
+      "想像、空想"
+    ],
+    "answer": "発明、発明品",
+    "explanation": "「invention」は名詞で「発明、発明品」という意味です（動詞は invent）。例: The telephone was a great invention.（電話は偉大な発明でした。）"
+  },
+  {
+    "question": "deck",
+    "options": [
+      "（船の）甲板、デッキ",
+      "錨、いかり",
+      "帆、セイル"
+    ],
+    "answer": "（船の）甲板、デッキ",
+    "explanation": "「deck」は名詞で「（船の）甲板、デッキ」という意味です。例: We stood on the deck of the ship.（私たちは船の甲板に立ちました。）"
+  },
+  {
+    "question": "sail",
+    "options": [
+      "沈む、溺れる",
+      "帆、航海する",
+      "停泊する、休む"
+    ],
+    "answer": "帆、航海する",
+    "explanation": "「sail」は名詞で「（船の）帆」、動詞で「航海する、出航する」という意味です。例: They sailed across the Pacific Ocean.（彼らは太平洋を横断して航海しました。）"
+  },
+  {
+    "question": "survive",
+    "options": [
+      "絶滅する、消える",
+      "生き残る、生存する",
+      "誕生する、生まれる"
+    ],
+    "answer": "生き残る、生存する",
+    "explanation": "「survive」は動詞で「生き残る、生存する」という意味です。例: Few plants can survive in the desert.（砂漠で生き残れる植物はほとんどありません。）"
+  },
+  {
+    "question": "develop",
+    "options": [
+      "縮小する、減らす",
+      "破壊する、壊す",
+      "開発する、発達する"
+    ],
+    "answer": "開発する、発達する",
+    "explanation": "「develop」は動詞で「開発する、発展させる、発達する」という意味です。例: They developed a new type of shoe.（彼らは新しいタイプの靴を開発しました。）"
+  },
+  {
+    "question": "non-slip",
+    "options": [
+      "滑り止めの、滑りにくい",
+      "防水の、水を通さない",
+      "軽量の、とても軽い"
+    ],
+    "answer": "滑り止めの、滑りにくい",
+    "explanation": "「non-slip」は形容詞で「滑り止めの、滑りにくい」という意味です。例: Wear non-slip shoes in the kitchen.（キッチンでは滑り止めのついた靴を履きなさい。）"
+  },
+  {
+    "question": "inspiration",
+    "options": [
+      "混乱、誤解",
+      "ひらめき、着想、刺激",
+      "失望、落胆"
+    ],
+    "answer": "ひらめき、着想、刺激",
+    "explanation": "「inspiration」は名詞で「ひらめき、インスピレーション、着想」という意味です。例: Nature gives scientists a lot of inspiration.（自然は科学者に多くのひらめきを与えます。）"
+  },
+  {
+    "question": "sole",
+    "options": [
+      "靴底、足の裏",
+      "かかと",
+      "靴ひも"
+    ],
+    "answer": "靴底、足の裏",
+    "explanation": "「sole」は名詞で「靴底、足の裏」、形容詞で「唯一の」という意味です。例: There is a hole in the sole of my shoe.（私の靴の底に穴が開いています。）"
+  },
+  {
+    "question": "boat shoe",
+    "options": [
+      "ボートシューズ（デッキシューズ）",
+      "長靴、レインブーツ",
+      "ハイヒール"
+    ],
+    "answer": "ボートシューズ（デッキシューズ）",
+    "explanation": "「boat shoe」は船の甲板でも滑りにくいように作られた「ボートシューズ（デッキシューズ）」のことです。例: Boat shoes are good for walking on wet decks.（ボートシューズは濡れた甲板を歩くのに適しています。）"
+  },
+  {
+    "question": "〜,don't you?",
+    "options": [
+      "〜しましたか？",
+      "〜ではありませんね？",
+      "〜ですよね？（付加疑問文）"
+    ],
+    "answer": "〜ですよね？（付加疑問文）",
+    "explanation": "「〜, don't you?」は相手の同意や確認を求める付加疑問文で「〜ですよね？」という意味です。例: You like music, don't you?（あなたは音楽が好きですよね？）"
+  },
+  {
+    "question": "one day",
+    "options": [
+      "ある日（過去の）",
+      "いつか将来",
+      "毎日"
+    ],
+    "answer": "ある日（過去の）",
+    "explanation": "「one day」は主に過去の話で「ある日」という意味で使われます。例: One day, I met an old friend in town.（ある日、町で旧友に会いました。）"
+  },
+  {
+    "question": "fall into 〜",
+    "options": [
+      "〜から飛び出す",
+      "〜を乗り越える",
+      "〜に落ちる、〜にはまる"
+    ],
+    "answer": "〜に落ちる、〜にはまる",
+    "explanation": "「fall into 〜」は「〜の中に落ちる、〜に陥る」という意味の熟語です。例: Be careful not to fall into the river.（川に落ちないように気をつけて。）"
+  },
+  {
+    "question": "able",
+    "options": [
+      "〜できない、無力な",
+      "〜することができる、有能な",
+      "忙しい、余裕がない"
+    ],
+    "answer": "〜することができる、有能な",
+    "explanation": "「able」は形容詞で「〜できる、能力がある」という意味です（be able to 〜 の形でよく使われます）。例: Will you be able to come tomorrow?（明日来ることができますか？）"
+  },
+  {
+    "question": "bee",
+    "options": [
+      "アリ（蟻）",
+      "ハチ（蜂）",
+      "チョウ（蝶）"
+    ],
+    "answer": "ハチ（蜂）",
+    "explanation": "「bee」は昆虫の「ハチ（ミツバチなど）」という意味です。例: A bee is flying around the flower.（ハチが花の周りを飛んでいます。）"
+  },
+  {
+    "question": "quarter",
+    "options": [
+      "2倍、二重",
+      "半分、2分の1",
+      "4分の1、25セント硬貨"
+    ],
+    "answer": "4分の1、25セント硬貨",
+    "explanation": "「quarter」は名詞で「4分の1、15分、25セント硬貨」という意味です。例: It's a quarter past three.（3時15分です。）"
+  },
+  {
+    "question": "coin",
+    "options": [
+      "硬貨、コイン",
+      "紙幣、お札",
+      "財布"
+    ],
+    "answer": "硬貨、コイン",
+    "explanation": "「coin」は名詞で「硬貨、コイン」という意味です。例: I found a coin on the ground.（地面にコインが落ちているのを見つけました。）"
+  },
+  {
+    "question": "paper clip",
+    "options": [
+      "ペーパークリップ（紙ばさみ）",
+      "消しゴム",
+      "ホッチキス"
+    ],
+    "answer": "ペーパークリップ（紙ばさみ）",
+    "explanation": "「paper clip」は書類などをまとめる「ペーパークリップ」のことです。例: Hold these papers together with a paper clip.（これらの書類をペーパークリップで留めてください。）"
+  },
+  {
+    "question": "potential",
+    "options": [
+      "過去、歴史",
+      "限界、制限",
+      "可能性、潜在能力"
+    ],
+    "answer": "可能性、潜在能力",
+    "explanation": "「potential」は名詞で「可能性、潜在能力」、形容詞で「潜在的な」という意味です。例: This new technology has great potential.（この新技術には大きな可能性があります。）"
+  },
+  {
+    "question": "agriculture",
+    "options": [
+      "工業",
+      "農業",
+      "漁業"
+    ],
+    "answer": "農業",
+    "explanation": "「agriculture」は名詞で「農業、農学」という意味です。例: Agriculture is very important for our food supply.（農業は私たちの食料供給にとって非常に重要です。）"
+  },
+  {
+    "question": "pollen",
+    "options": [
+      "樹液",
+      "種子",
+      "花粉"
+    ],
+    "answer": "花粉",
+    "explanation": "「pollen」は名詞で「花粉」という意味です。例: Bees carry pollen from flower to flower.（ハチは花から花へと花粉を運びます。）"
+  },
+  {
+    "question": "search",
+    "options": [
+      "隠す、秘密にする",
+      "見つける、発見する",
+      "探す、捜索する"
+    ],
+    "answer": "探す、捜索する",
+    "explanation": "「search」は動詞で「探す、捜索する」、名詞で「探索、検索」という意味です。例: They searched for the missing dog.（彼らは行方不明の犬を探しました。）"
+  },
+  {
+    "question": "narrow",
+    "options": [
+      "深い、底知れない",
+      "広い、幅広の",
+      "狭い、細い"
+    ],
+    "answer": "狭い、細い",
+    "explanation": "「narrow」は形容詞で「（幅が）狭い、細い」という意味です（反対語は wide）。例: The street is too narrow for a bus.（その通りはバスが通るには狭すぎます。）"
+  },
+  {
+    "question": "space",
+    "options": [
+      "重さ、質量",
+      "空間、場所、宇宙",
+      "時間、期間"
+    ],
+    "answer": "空間、場所、宇宙",
+    "explanation": "「space」は名詞で「空間、空きスペース、宇宙」という意味です。例: There is enough space for a desk here.（ここには机を置く十分なスペースがあります。）"
+  },
+  {
+    "question": "living",
+    "options": [
+      "生きている、生計",
+      "死んでいる、枯れた",
+      "人工の、作られた"
+    ],
+    "answer": "生きている、生計",
+    "explanation": "「living」は形容詞で「生きている」、名詞で「生活、生計」という意味です。例: All living things need water.（すべての生き物は水を必要とします。）"
+  },
+  {
+    "question": "plant",
+    "options": [
+      "鉱物、石／掘る",
+      "動物、生き物／育てる",
+      "植物、工場／植える"
+    ],
+    "answer": "植物、工場／植える",
+    "explanation": "「plant」は名詞で「植物、工場」、動詞で「（木や種を）植える」という意味です。例: We planted trees in the park.（私たちは公園に木を植えました。）"
+  },
+  {
+    "question": "creature",
+    "options": [
+      "機械、ロボット",
+      "建物、建造物",
+      "生き物、生物"
+    ],
+    "answer": "生き物、生物",
+    "explanation": "「creature」は名詞で「生き物、生物（人間を含む動物など）」という意味です。例: Dolphins are intelligent sea creatures.（イルカは知能の高い海の生き物です。）"
+  },
+  {
+    "question": "be able to 〜",
+    "options": [
+      "〜することができる",
+      "〜しなければならない",
+      "〜するつもりだ"
+    ],
+    "answer": "〜することができる",
+    "explanation": "「be able to 〜」は助動詞 can とほぼ同じ意味で「〜することができる」を表します。例: He is able to swim very fast.（彼はとても速く泳ぐことができます。）"
+  },
+  {
+    "question": "energy",
+    "options": [
+      "物質、材料",
+      "ゴミ、廃棄物",
+      "エネルギー、精力"
+    ],
+    "answer": "エネルギー、精力",
+    "explanation": "「energy」は名詞で「エネルギー、電力、活力」という意味です。例: Solar energy is clean and renewable.（太陽エネルギーはクリーンで再生可能です。）"
+  },
+  {
+    "question": "fridge",
+    "options": [
+      "電子レンジ",
+      "洗濯機",
+      "冷蔵庫"
+    ],
+    "answer": "冷蔵庫",
+    "explanation": "「fridge」は refrigerator の略で「冷蔵庫」という意味です。例: Put the milk in the fridge.（牛乳を冷蔵庫に入れなさい。）"
+  },
+  {
+    "question": "less",
+    "options": [
+      "より多くの、もっと多く",
+      "より少ない、もっと少なく",
+      "同じくらいの"
+    ],
+    "answer": "より少ない、もっと少なく",
+    "explanation": "「less」は little の比較級で「より少ない、もっと少なく」という意味です。例: Try to use less electricity.（電気の使用量を減らすように努めましょう。）"
+  },
+  {
+    "question": "electricity",
+    "options": [
+      "ガス、気体",
+      "電気、電力",
+      "水道、水力"
+    ],
+    "answer": "電気、電力",
+    "explanation": "「electricity」は名詞で「電気、電力」という意味です。例: Turn off the lights to save electricity.（節電のために電気を消しなさい。）"
+  },
+  {
+    "question": "continue",
+    "options": [
+      "始める、開始する",
+      "やめる、中断する",
+      "続ける、続く"
+    ],
+    "answer": "続ける、続く",
+    "explanation": "「continue」は動詞で「続ける、継続する、続く」という意味です。例: The rain continued all day.（雨は一日中降り続きました。）"
+  },
+  {
+    "question": "effort",
+    "options": [
+      "努力、取り組み",
+      "怠慢、油断",
+      "運、偶然"
+    ],
+    "answer": "努力、取り組み",
+    "explanation": "「effort」は名詞で「努力、骨折り」という意味です。例: Small efforts can make a big difference.（小さな努力が大きな違いを生むことがあります。）"
+  },
+  {
+    "question": "air conditioner",
+    "options": [
+      "扇風機",
+      "加湿器",
+      "エアコン、空調機"
+    ],
+    "answer": "エアコン、空調機",
+    "explanation": "「air conditioner」は部屋の温度や湿度を調節する「エアコン」のことです。例: It's hot, so let's turn on the air conditioner.（暑いのでエアコンをつけましょう。）"
+  },
+  {
+    "question": "air circulator",
+    "options": [
+      "掃除機",
+      "空気清浄機",
+      "サーキュレーター（空気循環機）"
+    ],
+    "answer": "サーキュレーター（空気循環機）",
+    "explanation": "「air circulator」は室内の空気を循環させる「サーキュレーター」のことです。例: An air circulator helps cool the room faster.（サーキュレーターを使うと部屋が早く涼しくなります。）"
+  },
+  {
+    "question": "curtain",
+    "options": [
+      "カーテン",
+      "クッション、座布団",
+      "カーペット、絨毯"
+    ],
+    "answer": "カーテン",
+    "explanation": "「curtain」は窓などに掛ける「カーテン」という意味です。例: Please close the curtains at night.（夜はカーテンを閉めてください。）"
+  },
+  {
+    "question": "eco-friendly",
+    "options": [
+      "環境に悪い、汚染する",
+      "高価な、贅沢な",
+      "環境にやさしい、エコな"
+    ],
+    "answer": "環境にやさしい、エコな",
+    "explanation": "「eco-friendly」は形容詞で「環境にやさしい、エコロジーに配慮した」という意味です。例: Using a reusable bag is eco-friendly.（マイバッグを使うことは環境にやさしいです。）"
+  },
+  {
+    "question": "turn off 〜",
+    "options": [
+      "〜を修理する、交換する",
+      "〜をつける、作動させる",
+      "〜（電気や水道など）を消す、止める"
+    ],
+    "answer": "〜（電気や水道など）を消す、止める",
+    "explanation": "「turn off 〜」は「（テレビや明かり、エアコンなどのスイッチ）を消す、止める」という意味の熟語です。例: Don't forget to turn off the TV.（テレビを消すのを忘れないで。）"
+  },
+  {
+    "question": "better",
+    "options": [
+      "最も良い（goodの最上級）",
+      "より悪い（badの比較級）",
+      "より良い（good / wellの比較級）"
+    ],
+    "answer": "より良い（good / wellの比較級）",
+    "explanation": "「better」は good / well の比較級で「より良い、もっと上手に」という意味です。例: Tomorrow will be a better day.（明日はもっと良い日になるでしょう。）"
+  }
+]
